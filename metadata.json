@@ -1,0 +1,6 @@
+{
+  "name": "Apex Auto Detailing — Mobile Detailing & Ceramic Coating",
+  "description": "Ultra-premium mobile auto detailing, paint correction, and ceramic coating digital showroom serving McKinney, Frisco, Celina, and Plano, Texas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
